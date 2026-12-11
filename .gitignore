@@ -70,3 +70,8 @@ AGENTS.md
 
 # clangd cache
 .cache/clangd/*
+
+# Python 字节码缓存
+__pycache__/
+*.py[cod]
+*$py.class
